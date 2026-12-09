@@ -1,0 +1,114 @@
+    * {
+        background-color: black;
+        color: white;
+        margin: 0;
+        padding: 0px;
+        font-family: 'Inter', sans-serif;
+
+    }
+
+    .container {
+        margin: 30px 340px;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        font-size: 18px;
+        padding: 0px 0px 30px 0px;
+        border-bottom: 1px solid #2e2d2d;
+
+
+        }
+
+    .home {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+        }
+    div a {
+        text-decoration: none;
+        }
+     /* For a huawer animation */
+    .navbar a {
+        color: #9a9a9a;
+        transition: color 0.3s ease;
+        }   
+        a:hover {
+            color: white;
+            }
+
+
+
+
+    .main {
+        margin: 150px 0px 0px 0px;
+        }
+
+    .projects{
+        font-size: 60px;
+        font-weight: bold;
+        padding: 60px 0px 40px 0px;
+        border-bottom: 1px solid #2e2d2d;
+        }
+
+    .sectionp1{
+        line-height: 1.6;
+        border-bottom: 1px solid #2e2d2d;
+        padding: 40px 0px;
+
+        display: flex;
+        justify-content: space-between;
+        }
+
+    .live_code{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .chai{
+        font-size: 25px;
+        font-weight: bold;
+
+        padding: 2px;
+        } 
+    
+    .description{
+        width: 500px;
+        color: #9a9a9a;
+        }  
+        
+    .technologies{
+        color: #9a9a9a;
+        padding: 2px;
+        font-size: 17px;
+        /* margin: 10px 0px; */
+        }
+
+    footer {
+        margin: 50px 0px;
+        color: #9a9a9a;
+        }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

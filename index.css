@@ -1,0 +1,135 @@
+    * {
+        background-color: black;
+        color: white;
+        margin: 0;
+        padding: 0px;
+        font-family: 'Inter',sans-serif;
+
+        }
+
+    .container {
+        margin: 30px 340px;
+        }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        font-size: 18px;
+        padding: 0px 0px 30px 0px;
+        border-bottom: 1px solid #2e2d2d;
+        }
+        /* For a huawer animation */
+    .navbar a {
+        color: #9a9a9a;
+        transition: color 0.3s ease;
+        }    
+    a:hover{
+        color: white;
+    }
+
+
+    .home {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+        }
+
+    .main {
+        margin: 150px 0px 0px 0px;
+        }
+
+    div a {
+        text-decoration: none;
+         }
+
+
+    .bigtext {
+        font-size: 120px;
+        font-weight: bold;   
+        }
+
+    .quoto {
+        /* font-size: 25px; */
+        margin-top: 28px;
+        color: #9a9a9a;
+        font-size: 1.3rem;
+        line-height: 1.6;
+
+        padding: 0px 0px 90px 0px;
+        border-bottom: 1px solid #2e2d2d;
+        }
+
+    .section1{
+        margin-top: 80px;
+        }    
+    .about {
+        font-weight: bold;
+        font-size: 30px;
+        }
+
+    .abouttext {
+        color: #9a9a9a;
+        /* font-size: 1.2rem;        */
+        margin-top: 20px;
+        line-height: 1.6;
+
+        padding: 0px 0px 90px 0px;
+        border-bottom: 1px solid #2e2d2d;
+        }
+
+    .section2{
+        padding: 90px 0px;
+        border-bottom: 1px solid #2e2d2d;
+        }    
+
+    .skills{
+        font-weight: bold;
+        font-size: 29px;
+        margin: 0px 0px 20px 0px;
+        }
+
+    .section2 ul {
+        display: flex;
+        gap: 30px;
+        }
+
+    .section2 li {
+        border: 1px solid rgb(48, 48, 52);
+        padding: 8px 18px;
+        border-radius: 999px;
+
+
+        list-style: none;
+        display: inline-block;
+        }
+
+    footer{
+        margin: 50px 0px;
+        color: #9a9a9a;
+        }    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
